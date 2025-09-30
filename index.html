@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Match Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>🎨 Color Match 🎮</h1>
+  <p>Chọn màu đúng với chữ hiển thị!</p>
+  
+  <div id="game">
+    <div id="word">RED</div>
+    <div id="buttons"></div>
+  </div>
+  
+  <p id="score">Điểm: 0</p>
+  <p id="timer">⏳ Thời gian: 30</p>
+
+  <div id="skills">
+    <button id="freeze">❄️ Freeze Time</button>
+    <button id="double">✨ Double Score</button>
+  </div>
+
+  <audio id="correct-sound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+  <audio id="wrong-sound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
